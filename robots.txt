@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://tondra93.github.io/color-joy/sitemap.xml
